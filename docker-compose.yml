@@ -3,6 +3,7 @@ services:
   app:
     build: .
     env_file: .env
+    network_mode: host
     environment:
       ERP_URL: http://erp:8100
     volumes:
